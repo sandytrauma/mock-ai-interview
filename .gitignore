@@ -37,7 +37,7 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 
-.mockaiprep-firebase-adminsdk-fbsvc-730ef4798d.json
+
 
 # vercel
 .vercel
